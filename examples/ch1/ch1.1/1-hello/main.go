@@ -1,15 +1,7 @@
 package main
 
-import (
-    "fmt"
-)
-
-const multiplier = 42
-
-func calc(x int) int {
-    return x * multiplier
-}
+import "fmt"
 
 func main() {
-    fmt.Println(calc(5))
+	fmt.Println("Hello World")
 }
