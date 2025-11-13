@@ -2,11 +2,12 @@ package main
 
 import (
     "fmt"
-    "math"
 )
 
+const multiplier = 42
+
 func calc(x int) int {
-    return x * 42 // ❌ magic number
+    return x * multiplier
 }
 
 func main() {
